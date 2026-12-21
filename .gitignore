@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build output and local toolchains
+build/
+dist/
+outputs/
+work/
+ffmpeg/
+js/
+tools/inno/
+
+# Editor and agent metadata
+.agents/
+.codex/
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+test_downloads/
+.tmp_appdata/

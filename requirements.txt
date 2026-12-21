@@ -1,0 +1,9 @@
+# 运行时依赖（打包时全部内置，最终用户无需安装任何东西）
+# 说明：yt-dlp 2024.11 起要求 Python 3.9+；
+#       若必须在 Python 3.8 下运行源码，请安装 yt-dlp<2024.11。
+yt-dlp>=2026.12.12
+yt-dlp-ejs>=0.9.0
+PyQt5>=5.15.9
+requests>=2.31.0
+curl_cffi>=0.7.0
+websocket-client>=1.6.0
